@@ -108,8 +108,12 @@
     }
 
     .contact-box p {
-      margin: 0;
+      margin: 0 0 6px;
       color: #c8c8d8;
+    }
+
+    .contact-box p:last-child {
+      margin-bottom: 0;
     }
   </style>
 </head>
@@ -118,7 +122,7 @@
 
     <header>
       <h1>Privacy Policy</h1>
-      <p>Readrr &mdash; Last updated: February 2026</p>
+      <p>Readrr &mdash; Last updated: March 2026</p>
     </header>
 
     <p>
@@ -183,7 +187,18 @@
       do not send marketing notifications.
     </p>
 
-    <h3>1.6 Crash and Diagnostic Data</h3>
+    <h3>1.6 Analytics</h3>
+    <p>
+      We use <strong>Firebase Analytics</strong> to collect anonymous usage
+      data to help us understand how the App is used and improve it over time.
+      This includes events such as signing in, adding a book, logging a reading
+      session, completing a book, unlocking an achievement, and starting a
+      subscription. Analytics data is aggregated and cannot be used to identify
+      you individually. You can opt out of analytics collection through your
+      device's Google account settings.
+    </p>
+
+    <h3>1.7 Crash and Diagnostic Data</h3>
     <p>
       We use <strong>Firebase Crashlytics</strong> to automatically collect
       crash reports in the event the App crashes. This may include:
@@ -225,6 +240,10 @@
         <tr>
           <td>Purchase status</td>
           <td>Grant or revoke premium features</td>
+        </tr>
+        <tr>
+          <td>Analytics events</td>
+          <td>Understand App usage and improve features</td>
         </tr>
         <tr>
           <td>Crash data</td>
@@ -271,8 +290,8 @@
       </thead>
       <tbody>
         <tr>
-          <td>Google Firebase (Auth, Firestore, Crashlytics)</td>
-          <td>Authentication, data storage, crash reporting</td>
+          <td>Google Firebase (Auth, Firestore, Crashlytics, Analytics)</td>
+          <td>Authentication, data storage, crash reporting, usage analytics</td>
           <td><a href="https://firebase.google.com/support/privacy" target="_blank">firebase.google.com/support/privacy</a></td>
         </tr>
         <tr>
@@ -287,7 +306,7 @@
         </tr>
         <tr>
           <td>Google Play</td>
-          <td>Payment processing</td>
+          <td>Payment processing and app distribution</td>
           <td><a href="https://play.google.com/about/privacy-security-deception" target="_blank">play.google.com/about/privacy-security-deception</a></td>
         </tr>
         <tr>
@@ -303,15 +322,18 @@
 
     <p>
       Your account and reading data is retained for as long as your account
-      exists. If you sign out without a linked account, locally stored data
-      remains on your device until you uninstall the App.
+      exists. If you use the App without signing in, reading data is stored
+      locally on your device and is removed when you uninstall the App.
+    </p>
+    <p>
+      You can permanently delete your account and all associated data at any
+      time directly within the App by going to <strong style="color:#c8c8d8;">Account &rarr; Delete account</strong>.
+      You will be asked to re-authenticate with Google to confirm. Once deleted,
+      your data cannot be recovered.
     </p>
     <p>
       Crash reports are retained by Firebase Crashlytics for 90 days.
-    </p>
-    <p>
-      We do not currently offer an in-app account deletion flow. To request
-      deletion of your data, please contact us using the details below.
+      Analytics data is retained by Firebase Analytics for up to 14 months.
     </p>
 
     <!-- 6 -->
@@ -331,8 +353,9 @@
     <ul>
       <li>Access the personal data we hold about you</li>
       <li>Request correction of inaccurate data</li>
-      <li>Request deletion of your data</li>
+      <li>Request deletion of your data (also available directly in-app)</li>
       <li>Object to or restrict processing of your data</li>
+      <li>Opt out of analytics collection via your Google account settings</li>
     </ul>
     <p>To exercise any of these rights, please contact us at the address below.</p>
 
